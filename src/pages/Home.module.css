@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.deleteCompletedBtn {
+  align-self: flex-end;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.deleteCompletedBtn:hover:not(:disabled) {
+  background: rgba(233, 30, 140, 0.2);
+  border-color: #e91e8c;
+  color: #fff;
+}
+
+.deleteCompletedBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
